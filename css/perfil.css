@@ -1,0 +1,54 @@
+/* ============================================================
+   BLOQUE 1: CONTENEDOR DE DATOS
+   Tarjeta principal que envuelve todo el perfil del usuario.
+   ============================================================ */
+#datos {
+    width: 600px;
+    margin: 15px auto;
+    background-color: white;
+    border-radius: 20px;
+    border: 1px solid gray;
+}
+
+/* ============================================================
+   BLOQUE 2: DATOS PERSONALES
+   Sección superior con foto, nombre y correo del usuario.
+   ============================================================ */
+#datos-personales {
+    padding: 20px;
+    font-size: 12px;
+    text-align: center;
+}
+
+#datos-personales .nombre {
+    color: orange;
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* ============================================================
+   BLOQUE 3: TARJETAS DE POSTULACIÓN
+   Estilos reutilizables para cada postulación activa o historial.
+   ============================================================ */
+.postulacion {
+    width: 85%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    margin: 8px auto;
+}
+
+.postulacion h4 {
+    color: #1D0C6A;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+/* ============================================================
+   BLOQUE 4: TABLA RESUMEN
+   Estilos específicos para la tabla de resumen de postulaciones.
+   ============================================================ */
+.tabla-resumen {
+    width: 90%;
+    margin: 20px auto;
+}

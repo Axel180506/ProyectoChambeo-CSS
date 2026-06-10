@@ -1,0 +1,55 @@
+/* ============================================================
+   BLOQUE 1: CONTENEDOR DEL FORMULARIO
+   Tarjeta principal que envuelve el formulario de publicación.
+   ============================================================ */
+#puesto {
+    width: 500px;
+    background: white;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+/* ============================================================
+   BLOQUE 2: ENCABEZADO DE VACANTE
+   Barra superior del formulario con título "Publicar Vacante".
+   ============================================================ */
+#vacante {
+    width: 100%;
+    padding: 10px;
+    background-color: #1D0C6A;
+}
+
+#vacante p {
+    color: white;
+    margin: 0;
+}
+
+/* ============================================================
+   BLOQUE 3: CAMPOS DEL FORMULARIO
+   Estilos para inputs de texto, textarea y campos de pago.
+   ============================================================ */
+#puesto input:not([type="checkbox"]) {
+    width: 90%;
+}
+
+/* ============================================================
+   BLOQUE 4: CHECKBOXES DE DÍAS
+   Estilo para los checkboxes de selección de días laborales.
+   Nota: se usa clase .dias en lugar de id para permitir múltiples elementos.
+   ============================================================ */
+.dias {
+    width: auto;
+    height: auto;
+    display: inline-block;
+}
+
+/* ============================================================
+   BLOQUE 5: BOTÓN DE ENVÍO
+   Estilos para el botón principal "Publicar Vacante".
+   ============================================================ */
+#puesto button {
+    width: 95%;
+    margin: 10px;
+}

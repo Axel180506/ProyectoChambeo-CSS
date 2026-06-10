@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Publicar Vacante - CHAMBEO</title>
+
+    <link rel="stylesheet" href="../../css/general.css">
+    <link rel="stylesheet" href="../../css/trabajos.css">
+
+    <link rel="icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRImCqYVkTjYDSIVlWDPi_AUOZ8jC6qwG8Wfw&s"
+        type="image/x-icon">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>
+            <a href="home.html">CHAMBEO</a>
+        </h1>
+
+        <nav class="menú">
+            <ul>
+                <li><a href="../home/home.html"><i class="fas fa-home" title="Home"></i></a></li>
+
+                <li><a href="trabajos.html">
+                    <i class="fas fa-bullhorn" title="Publicar Vacante"></i>
+                </a></li>
+
+                <li><a href="../perfil/perfil.html">
+                    <i class="fas fa-user" title="Perfil"></i>
+                </a></li>
+
+                <li><a href="../index.html">
+                    <i class="fas fa-sign-out-alt" title="Cerrar Sesión"></i>
+                </a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main id="contenedor">
+
+        <section id="puesto">
+
+            <form action="trabajos.html" method="post">
+
+                <section id="vacante">
+                    <p><i class="fas fa-bullhorn"></i> Publicar Vacante</p>
+                </section>
+
+                <section id="postulacion">
+
+                    <p>
+                        Completa la información para encontrar el talento ideal para tu negocio
+                    </p>
+
+                    <h2>¿Qué necesitas?</h2>
+
+                    <p><i class="fas fa-briefcase"></i> Título del puesto</p>
+
+                    <input type="text"
+                        name="titulo"
+                        id="titulo"
+                        placeholder="Mesero/a, Cajero/a, Repartidor/a..."
+                        required>
+
+                    <p><i class="fas fa-align-left"></i> Descripción del puesto</p>
+
+                    <textarea name="descripción"
+                        id="descripción"
+                        placeholder="Describe las actividades, responsabilidades y lo que esperas"
+                        required></textarea>
+
+                    <p><i class="fas fa-map-marker-alt"></i> Ubicación</p>
+
+                    <input type="text"
+                        name="direccion"
+                        id="direccion"
+                        placeholder="Sector o dirección exacta"
+                        required>
+
+                </section>
+
+                <section id="tiempo">
+
+                    <h2>Duración y Horario</h2>
+
+                    <p><i class="fas fa-calendar-alt"></i> ¿Qué días necesitas?</p>
+
+                    <input type="checkbox" name="lunes" class="dias" value="lunes">Lunes
+
+                    <input type="checkbox" name="martes" class="dias" value="martes">Martes
+
+                    <input type="checkbox" name="miercoles" class="dias" value="miercoles">Miércoles
+
+                    <input type="checkbox" name="jueves" class="dias" value="jueves">Jueves
+
+                    <input type="checkbox" name="viernes" class="dias" value="viernes">Viernes
+
+                    <br>
+
+                    <input type="checkbox" name="sabado" class="dias" value="sabado">Sábado
+
+                    <input type="checkbox" name="domingo" class="dias" value="domingo">Domingo
+
+                    <p><i class="fas fa-clock"></i> Hora de inicio</p>
+
+                    <input type="time" name="hora1" id="hora1" required>
+
+                    <p><i class="fas fa-clock"></i> Hora de salida</p>
+
+                    <input type="time" name="hora2" id="hora2" required>
+
+                </section>
+
+                <section id="pago">
+
+                    <h2>Pago Propuesto</h2>
+
+                    <p><i class="fas fa-dollar-sign"></i> Pago diario (USD)</p>
+
+                    <input type="number"
+                        name="suel"
+                        id="suel"
+                        placeholder="$10"
+                        required>
+
+                    <p>Pago promedio en Ecuador: $12 a $20 por día</p>
+
+                </section>
+
+                <button type="submit">Publicar Vacante</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="pie">
+
+        <p>CHAMBEO — 2026</p>
+
+        <h3>Detalles</h3>
+
+        <br><br>
+
+        <details>
+            <summary>
+                <i class="fas fa-question-circle"></i> Propósito de CHAMBEO
+            </summary>
+
+            <p>
+                El propósito de CHAMBEO es facilitar la conexión entre empleadores
+                y empleados, ofreciendo una plataforma sencilla y eficiente
+                para encontrar oportunidades laborales adecuadas.
+            </p>
+        </details>
+
+        <br>
+
+        <details>
+            <summary>
+                <i class="fas fa-question-circle"></i> ¿Por qué escoger a CHAMBEO?
+            </summary>
+
+            <p>
+                Porque nos dedicamos a ofrecer una plataforma eficiente y sencilla
+                para conectar empleadores y empleados, garantizando una experiencia
+                positiva para ambas partes.
+            </p>
+        </details>
+
+        <br>
+
+        <details>
+            <summary>
+                <i class="fas fa-user"></i> Creador de CHAMBEO
+            </summary>
+
+            <p>
+                El creador es un estudiante de la Universidad de las Fuerzas Armadas ESPE,
+                conocido como Axel Molina estudiante de Ingeniería en Sistemas.
+            </p>
+        </details>
+
+        <br><br>
+
+    </footer>
+
+</body>
+
+</html>

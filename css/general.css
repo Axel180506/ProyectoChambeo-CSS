@@ -1,0 +1,328 @@
+/* ============================================================
+   BLOQUE 1: CONFIGURACIÓN GENERAL
+   Selector universal, body, fuente, fondo, color e interlineado.
+   ============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: whitesmoke;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* ============================================================
+   BLOQUE 2: TÍTULOS, PÁRRAFOS Y ENLACES
+   Estilos para h1, h2, h3, p, a y a:hover.
+   ============================================================ */
+h2 {
+    color: #1D0C6A;
+    font-size: 16px;
+    margin: 10px;
+}
+
+h3 {
+    font-size: 15px;
+    color: #1D0C6A;
+}
+
+p {
+    color: gray;
+    font-size: 14px;
+    margin: 10px;
+}
+
+a {
+    color: #1D0C6A;
+}
+
+a:hover {
+    color: orange;
+}
+
+/* ============================================================
+   BLOQUE 3: ELEMENTOS SEMÁNTICOS PRINCIPALES
+   Estilos para header, nav, main, section, article, aside y footer.
+   ============================================================ */
+header {
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 32px;
+    align-items: center;
+    background-color: #1D0C6A;
+}
+
+header h1 a {
+    font-size: 22px;
+    color: orange;
+}
+
+main {
+    width: 100%;
+}
+
+aside {
+    padding: 10px;
+    color: gray;
+}
+
+footer {
+    width: 100%;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    background-color: #1D0C6A;
+}
+
+/* ============================================================
+   BLOQUE 4: MENÚ DE NAVEGACIÓN
+   Estilos para nav ul, nav li a y nav li a:hover.
+   ============================================================ */
+nav ul {
+    display: flex;
+    align-items: center;
+}
+
+nav li a {
+    padding: 8px 16px;
+    color: white;
+}
+
+nav li a:hover {
+    color: orange;
+}
+
+/* ============================================================
+   BLOQUE 5: CONTENIDO Y SECCIONES
+   Estilos para main, section, article y aside.
+   ============================================================ */
+section {
+    width: 100%;
+}
+
+article {
+    background-color: white;
+    border-radius: 15px;
+    border: 1px solid gray;
+    text-align: center;
+    display: inline-block;
+    margin: 25px;
+    vertical-align: top;
+    width: 260px;
+    min-height: 280px;
+}
+
+article h3 {
+    color: #1D0C6A;
+    margin: 10px;
+}
+
+article p {
+    font-size: 12px;
+    color: gray;
+}
+
+/* ============================================================
+   BLOQUE 6: IMÁGENES Y MULTIMEDIA
+   Estilos para img, figure, figcaption e iframe.
+   ============================================================ */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ============================================================
+   BLOQUE 7: LISTAS
+   Estilos para ul, ol y li.
+   ============================================================ */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+/* ============================================================
+   BLOQUE 8: FORMULARIOS
+   Estilos para form, label, input, textarea, select y button.
+   ============================================================ */
+form {
+    width: 100%;
+}
+
+label {
+    font-size: 13px;
+    color: #1D0C6A;
+    display: block;
+    margin-bottom: 4px;
+}
+
+input {
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 10px;
+    margin: 10px;
+    background: whitesmoke;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: 2px solid #1D0C6A;
+}
+
+textarea {
+    width: 90%;
+    height: 90px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 10px;
+    margin: 10px;
+    background: whitesmoke;
+    font-size: 14px;
+}
+
+select {
+    height: 40px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    padding: 6px 10px;
+    margin: 10px;
+    background: whitesmoke;
+    font-size: 14px;
+    color: gray;
+}
+
+button {
+    height: 40px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+/* ============================================================
+   BLOQUE 9: TABLAS
+   Estilos para table, thead, tbody, tr, th y td.
+   ============================================================ */
+table {
+    width: 90%;
+    margin: 20px;
+    border-collapse: collapse;
+    border: 1px solid gray;
+}
+
+th {
+    background-color: #1D0C6A;
+    color: white;
+    text-align: center;
+    border: none;
+    padding: 8px;
+    font-size: 13px;
+}
+
+td {
+    color: gray;
+    font-size: 13px;
+    border: none;
+    padding: 6px 8px;
+    vertical-align: middle;
+}
+
+/* ============================================================
+   BLOQUE 10: PIE DE PÁGINA
+   Estilos para footer, footer p y footer address.
+   ============================================================ */
+footer p {
+    color: white;
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+footer h3 {
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+footer a {
+    color: orange;
+}
+
+footer a:hover {
+    color: white;
+}
+
+footer details summary {
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+footer details p {
+    color: #ccc;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    main,
+    aside {
+        width: 95%;
+    }
+
+    section,
+    article,
+    aside {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea,
+    button,
+    meter,
+    progress,
+    audio {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 16px;
+    }
+}
